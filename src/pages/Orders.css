@@ -1,0 +1,84 @@
+.order-id { font-size: 0.78rem; background: var(--gray-100); padding: 2px 6px; border-radius: 4px; }
+
+.order-modal { max-width: 620px; }
+
+.order-section {
+  background: var(--gray-50);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+
+.order-section h4 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gray-400);
+  margin-bottom: 8px;
+}
+
+.order-section p { font-size: 0.875rem; color: var(--gray-600); line-height: 1.6; }
+
+.order-item-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+.order-item-row:last-child { border-bottom: none; }
+.order-item-row img { width: 44px; height: 44px; object-fit: cover; border-radius: 6px; background: var(--gray-200); flex-shrink: 0; }
+.order-item-row > div { flex: 1; }
+.oi-name { font-size: 0.85rem; font-weight: 600; }
+.oi-meta { font-size: 0.75rem; color: var(--gray-400); }
+
+.status-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+
+.status-btn {
+  padding: 7px 14px;
+  border-radius: var(--radius);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  background: var(--gray-100);
+  color: var(--gray-600);
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: var(--font);
+  border: 1.5px solid transparent;
+}
+
+.status-btn:hover { border-color: var(--orange); color: var(--orange); }
+.status-btn.current { background: var(--orange); color: white; border-color: var(--orange); }
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  padding: 7px 14px;
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--gray-100);
+  color: var(--gray-600);
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: var(--font);
+  text-transform: capitalize;
+}
+
+.filter-tab.active { background: var(--orange); color: white; }
+.filter-tab:hover:not(.active) { background: var(--gray-200); }
+
+.empty-state {
+  padding: 60px 32px;
+  text-align: center;
+  color: var(--gray-400);
+}
+.empty-state span { font-size: 2.5rem; display: block; margin-bottom: 12px; }
+.empty-state p { font-size: 0.875rem; }
